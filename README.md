@@ -1,2 +1,17 @@
 # My-precious-experience
 I'm coming to share my study experience,i almost take all the knowledge from the internet,And i know github such a perfect wet for anyone,so i try to use it and share my thought with more people
+
+Learning Goals
+By June 2028, I aim to build the skills needed for Java backend and AI agent development, and complete a project that I can run, deploy, and explain clearly.
+Learning Roadmap
+1. Java fundamentals: Review object-oriented programming, collections, exceptions, generics, and basic concurrency to build a solid foundation for backend development.
+2. Web and databases: Learn HTTP, REST APIs, and MySQL table design, indexes, and transactions. Understand how services receive requests and store data.
+3. Spring Boot backend development: Learn Spring Boot, Spring MVC, and MyBatis. Build a campus services or task management API connected to MySQL.
+4. Python and LLM APIs: Learn Python, FastAPI, and Pydantic. Connect to an LLM and handle structured outputs and streaming responses.
+5. Agent tool calling: Let the model choose tools based on the user’s request. The application validates and executes those tool calls, then returns the results to the model.
+6. Integration and engineering: Connect the Java backend and Python agent service through APIs. Learn testing, Git, Docker, and Linux.
+7. RAG and workflows: Add knowledge retrieval, source citations, state management, and evaluation. Learn LangGraph, MCP, and multi-agent systems when they become useful.
+8. Backend components as needed: Learn Redis and message queues based on project requirements, rather than adding technologies just to make the tech stack look bigger.
+9. Internship preparation: Improve project documentation and demos. Review data structures, computer networks, operating systems, databases, and common Java/Spring concepts.
+
+As a beginner, I often feel overwhelmed and unsure where to start. I know my general direction is Java backend and AI agent development, but I’m still figuring out the details and the right order to learn everything. I’ve been working out the roadmap step by step through conversations with GPT. I’ll add to it as I learn more.
