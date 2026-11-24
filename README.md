@@ -1,6 +1,7 @@
 # My-precious-experience
 I'm coming to share my study experience,i almost take all the knowledge from the internet,And i know github such a perfect wet for anyone,so i try to use it and share my thought with more people
 
+2026.11.23
 Learning Goals
 By June 2028, I aim to build the skills needed for Java backend and AI agent development, and complete a project that I can run, deploy, and explain clearly.
 Learning Roadmap
@@ -15,3 +16,6 @@ Learning Roadmap
 9. Internship preparation: Improve project documentation and demos. Review data structures, computer networks, operating systems, databases, and common Java/Spring concepts.
 
 As a beginner, I often feel overwhelmed and unsure where to start. I know my general direction is Java backend and AI agent development, but I’m still figuring out the details and the right order to learn everything. I’ve been working out the roadmap step by step through conversations with GPT. I’ll add to it as I learn more.
+
+2026.11.24
+Today I started my journey of learning Java. I focused on sorting algorithms, got familiar with common collections including ArrayList, Set and Map, and gained a basic understanding of related data structures. I learned how these containers store and organize data, as well as their core features and usage scenarios. I will keep recording my learning progress here and consolidate my knowledge with more coding practice later.
