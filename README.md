@@ -19,3 +19,7 @@ As a beginner, I often feel overwhelmed and unsure where to start. I know my gen
 
 2026.11.24
 Today I started my journey of learning Java. I focused on sorting algorithms, got familiar with common collections including ArrayList, Set and Map, and gained a basic understanding of related data structures. I learned how these containers store and organize data, as well as their core features and usage scenarios. I will keep recording my learning progress here and consolidate my knowledge with more coding practice later.
+
+2026.11.26
+Today I delved into binary trees and red-black trees in data structures. I sorted out their underlying storage logic, as well as the node rebalancing and structure restructuring rules during data insertion. I found that their core design ideas share notable similarities with the B+ tree index storage structure adopted by the MySQL InnoDB engine, which I learned about previously when studying database knowledge.
+In addition, I also studied the Set collection framework and the implementation principles of hash tables. I focused especially on the composite underlying structure of hash tables since JDK 8 — the combination of array, linked list and red-black tree — and its corresponding functional features.
