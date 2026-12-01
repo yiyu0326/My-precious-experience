@@ -70,3 +70,6 @@ overwriting values.
 The practical conclusion: ArrayList plus HashMap covers most real code; order
 only justifies switching to the Tree family when range or nearest-value queries
 are actually needed.
+
+2026.12.1
+I’ve learned quite a lot today. I finished the Java Collections framework, including TreeMap and TreeSet. Then I went through exception handling in Java. I’m planning to start a project soon and learn Spring Boot along with MyBatis and other related frameworks. I feel like the knowledge I’ve learned hasn’t come together yet; I’ll only really understand it by building something hands-on.
