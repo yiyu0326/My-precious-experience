@@ -73,3 +73,6 @@ are actually needed.
 
 2026.12.1
 I’ve learned quite a lot today. I finished the Java Collections framework, including TreeMap and TreeSet. Then I went through exception handling in Java. I’m planning to start a project soon and learn Spring Boot along with MyBatis and other related frameworks. I feel like the knowledge I’ve learned hasn’t come together yet; I’ll only really understand it by building something hands-on.
+
+2026.12.3
+I’ve learned the basic syntax of Python. Bitwise operations are pretty interesting — AND, OR, left shift and right shift. Then I started working on an AI medical assistant project to try things out. Today I learned how to configure and pass interfaces, and I also found that Lombok’s @Data is really handy for generating setters and getters.
