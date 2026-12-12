@@ -1,78 +1,66 @@
-# My-precious-experience
-I'm coming to share my study experience,i almost take all the knowledge from the internet,And i know github such a perfect wet for anyone,so i try to use it and share my thought with more people
+我的学习记录
+
+来分享下我的学习经历，我基本都是在网上自学的。知道 GitHub 是个很好的平台，所以打算把自己的想法都更在上面，和更多人交流。
 
 2026.11.23
-Learning Goals
-By June 2028, I aim to build the skills needed for Java backend and AI agent development, and complete a project that I can run, deploy, and explain clearly.
-Learning Roadmap
-1. Java fundamentals: Review object-oriented programming, collections, exceptions, generics, and basic concurrency to build a solid foundation for backend development.
-2. Web and databases: Learn HTTP, REST APIs, and MySQL table design, indexes, and transactions. Understand how services receive requests and store data.
-3. Spring Boot backend development: Learn Spring Boot, Spring MVC, and MyBatis. Build a campus services or task management API connected to MySQL.
-4. Python and LLM APIs: Learn Python, FastAPI, and Pydantic. Connect to an LLM and handle structured outputs and streaming responses.
-5. Agent tool calling: Let the model choose tools based on the user’s request. The application validates and executes those tool calls, then returns the results to the model.
-6. Integration and engineering: Connect the Java backend and Python agent service through APIs. Learn testing, Git, Docker, and Linux.
-7. RAG and workflows: Add knowledge retrieval, source citations, state management, and evaluation. Learn LangGraph, MCP, and multi-agent systems when they become useful.
-8. Backend components as needed: Learn Redis and message queues based on project requirements, rather than adding technologies just to make the tech stack look bigger.
-9. Internship preparation: Improve project documentation and demos. Review data structures, computer networks, operating systems, databases, and common Java/Spring concepts.
 
-As a beginner, I often feel overwhelmed and unsure where to start. I know my general direction is Java backend and AI agent development, but I’m still figuring out the details and the right order to learn everything. I’ve been working out the roadmap step by step through conversations with GPT. I’ll add to it as I learn more.
+学习目标
+
+到 2028 年 6 月，打算把 Java 后端和 AI Agent 开发的技能练扎实，做能自己跑起来、能部署、也能讲明白的项目。然后准备实习
+
+学习路线图
+
+1. Java 基础：把面向对象、集合、异常、泛型、基础并发再过一遍，把后端的底子打牢。
+2. Web 与数据库：学 HTTP、REST 接口、MySQL 表设计、索引和事务，搞懂服务是怎么收请求、存数据的。
+3. Spring Boot 后端开发：学 Spring Boot、Spring MVC 和 MyBatis，做一个对接 MySQL 的校园服务或者任务管理接口。
+4. Python 与大模型接口：学 Python、FastAPI 和 Pydantic，对接大语言模型，处理结构化输出和流式响应。
+5. 智能体工具调用：让模型根据用户需求自己选工具，应用端校验并执行工具调用，再把结果返回给模型。
+6. 整合与工程化：通过接口打通 Java 后端和 Python 智能体服务，学测试、Git、Docker 和 Linux。
+7. 检索增强与工作流：补上知识检索、来源引用、状态管理和效果评估，等用得上的时候再学 LangGraph、MCP 和多智能体系统。
+8. 按需补后端组件：根据项目需求学 Redis、消息队列，不为了堆技术栈盲目加东西。
+9. 实习准备：把项目文档和演示做好，复习数据结构、计算机网络、操作系统、数据库，还有 Java/Spring 的常见考点。
+
+作为初学者经常会觉得内容太多、不知道从哪下手。我知道大方向是 Java 后端和 AI 智能体开发，但具体细节和学习顺序还在慢慢摸。一直在和 GPT 对话一步步梳理路线，后面学到新东西也会持续补充。
 
 2026.11.24
-Today I started my journey of learning Java. I focused on sorting algorithms, got familiar with common collections including ArrayList, Set and Map, and gained a basic understanding of related data structures. I learned how these containers store and organize data, as well as their core features and usage scenarios. I will keep recording my learning progress here and consolidate my knowledge with more coding practice later.
+
+今天正式开始学 Java。主要看了排序算法，熟悉了 ArrayList、Set、Map 这几个常用集合，对相关的数据结构有了初步了解。搞懂了这些容器是怎么存数据、怎么组织的，各自有什么特点、什么时候用。后面会接着在这记录进度，多写代码巩固。
 
 2026.11.26
-Today I delved into binary trees and red-black trees in data structures. I sorted out their underlying storage logic, as well as the node rebalancing and structure restructuring rules during data insertion. I found that their core design ideas share notable similarities with the B+ tree index storage structure adopted by the MySQL InnoDB engine, which I learned about previously when studying database knowledge.
-In addition, I also studied the Set collection framework and the implementation principles of hash tables. I focused especially on the composite underlying structure of hash tables since JDK 8 — the combination of array, linked list and red-black tree — and its corresponding functional features.
+
+今天深入看了数据结构里的二叉树和红黑树，理了下它们底层的存储逻辑，还有插入数据的时候怎么转节点、怎么调整结构。发现核心思路和之前学数据库时接触的 MySQL InnoDB 的 B + 树索引挺像的。
+另外还看了 Set 集合的体系和哈希表的实现原理，重点研究了 JDK 8 以后哈希表的底层结构 —— 数组 + 链表 + 红黑树，以及对应的功能特点。
 
 2026.11.30
-Today I went through the Java Collections Framework from the top down.
 
-I started with the overall structure: Collection and Map are two parallel
-hierarchies, not one containing the other. Collection splits into List (ordered,
-duplicates allowed, index-based), Set (no duplicates), and Queue/Deque, while
-Map holds key-value pairs. A key realisation was that most Set implementations
-are thin wrappers around a Map — HashSet is just a HashMap using its keys,
-TreeSet is a TreeMap using its keys.
+今天把 Java 集合框架从头到尾理了一遍。
 
-Then I looked at List. ArrayList is backed by a plain Object[] but is not itself
-an array: a Java array has a fixed length, so ArrayList fakes dynamic growth by
-allocating a 1.5x larger array, copying everything across, and swapping the
-reference. I also learned that capacity and size are different things, and that
-the backing array is allocated lazily (defaulting to 10 on the first add), which
-is why pre-sizing matters when the element count is known. LinkedList turned out
-to be far less useful than textbooks suggest, because locating a position is
-still O(n), and ArrayDeque is the better stack and queue.
+先从整体结构说起：Collection 和 Map 是两条并行的线，不是谁包含谁。Collection 下面分 List（有序、可重复、按索引访问）、Set（元素不重复）和 Queue/Deque（队列 / 双端队列）；Map 存的是键值对。一个很重要的点：大部分 Set 其实就是对应 Map 套了层壳 ——HashSet 底层就是只用键的 HashMap，TreeSet 就是只用键的 TreeMap。
 
-For Set, I compared HashSet, LinkedHashSet and TreeSet: they differ in ordering
-and in how duplicates are detected — hashCode plus equals for the hash-based
-ones, and compare() == 0 for the tree-based one.
+然后是 List。ArrayList 底层是 Object 数组，但它不等于数组：Java 数组长度是固定的，ArrayList 是靠申请 1.5 倍大的新数组、拷贝元素、替换引用来实现动态扩容的。还搞懂了容量和 size 不是一回事，底层数组是懒加载的（第一次 add 的时候默认初始容量 10），所以知道元素数量的话提前预设容量很重要。LinkedList 实际没教材里说的那么好用，因为找位置还是 O (n)，做栈和队列用 ArrayDeque 更合适。
 
-HashMap was the most detailed part. In JDK 8 it is an array plus linked lists
-plus red-black trees. Capacity is always a power of two so that (n - 1) & hash
-can replace modulo. The hash is spread with h ^ (h >>> 16) so high bits also
-affect bucket selection. Collisions chain into a list, which treeifies at 8
-nodes when the table holds at least 64 buckets, and reverts to a list at 6.
-The load factor is 0.75, and resizing doubles the table using a low/high-bit
-split. I also covered LinkedHashMap's access-order mode for LRU caches and
-ConcurrentHashMap's shift from segment locks to per-bin locking.
+Set 部分对比了 HashSet、LinkedHashSet 和 TreeSet：区别主要在有序性和怎么判断重复 —— 哈希实现的用 hashCode 加 equals，树实现的用 compare () 返回 0 来判断。
 
-Finally, TreeSet and TreeMap. The core insight is that TreeSet literally calls
-TreeMap.put(element, PRESENT), so they share one red-black tree and one
-O(log n) cost model. The differences are only in what they store: single
-elements versus key-value entries, ordered by element versus ordered by key,
-with duplicates judged by compare() rather than equals(). I compared their
-APIs one by one — first/last, floor/ceiling, lower/higher, subSet/subMap —
-and noted that range methods return live, left-inclusive right-exclusive views.
-I finished with the pitfalls: compare() deciding equality, null handling under
-natural ordering, keys needing to be mutually comparable, and put silently
-overwriting values.
+HashMap 是看得最细的。JDK 8 里是数组 + 链表 + 红黑树。容量永远是 2 的幂，这样就能用`(n - 1) & hash`代替取模。哈希值会做一次扰动`h ^ (h >>> 16)`，让高位也影响桶的选择。冲突的元素先链成链表，当一个桶里有 8 个节点且总桶数≥64 的时候，链表就转成红黑树；节点降到 6 个又转回链表。负载因子 0.75，扩容的时候数组翻倍，用高低位拆分的方式重新分配元素。还了解了 LinkedHashMap 的访问顺序模式可以做 LRU 缓存，还有 ConcurrentHashMap 从分段锁进化到逐桶锁的原理。
 
-The practical conclusion: ArrayList plus HashMap covers most real code; order
-only justifies switching to the Tree family when range or nearest-value queries
-are actually needed.
+最后是 TreeSet 和 TreeMap。核心就是：TreeSet 本质上就是调用`TreeMap.put(element, PRESENT)`，共用一棵红黑树，时间复杂度都是 O (log n)。区别只在存的东西：一个存单个元素，一个存键值对；一个按元素排序，一个按键排序；一个用 compare () 判重，一个用 equals ()。把 API 挨个对比了一遍 ——first/last、floor/ceiling、lower/higher、subSet/subMap—— 注意范围方法返回的是实时视图，左闭右开。最后整理了踩坑点：compare () 决定相等、自然排序下的 null 处理、键要能相互比较、put 会静默覆盖值之类的。
+
+实际用下来的感觉：平时写代码 ArrayList 加 HashMap 基本能覆盖绝大多数场景；只有真的需要范围查询、找邻近值的时候，才用得上树结构的集合。
 
 2026.12.1
-I’ve learned quite a lot today. I finished the Java Collections framework, including TreeMap and TreeSet. Then I went through exception handling in Java. I’m planning to start a project soon and learn Spring Boot along with MyBatis and other related frameworks. I feel like the knowledge I’ve learned hasn’t come together yet; I’ll only really understand it by building something hands-on.
+
+今天学了不少东西。把 Java 集合收尾了，TreeMap 和 TreeSet 都看完了。接着过了一遍 Java 的异常处理。打算很快开个项目，边做边学 Spring Boot、MyBatis 这些框架。现在感觉知识点还没串起来，还是得动手做项目才能真正吃透。
 
 2026.12.3
-I’ve learned the basic syntax of Python. Bitwise operations are pretty interesting — AND, OR, left shift and right shift. Then I started working on an AI medical assistant project to try things out. Today I learned how to configure and pass interfaces, and I also found that Lombok’s @Data is really handy for generating setters and getters.
+
+学完了 Python 基础语法。位运算还挺有意思的 —— 与、或、左移右移。之后开始动手做一个 AI 医疗助手的项目练手。今天学了怎么配置和调用接口，也发现 Lombok 的 @Data 注解生成 getter setter 是真的方便。
+
+2026.12.12
+
+今天把 Spring Boot 的核心概念和三层架构的规范理清楚了，也对着自己项目里的登录接口从头到尾捋了一遍。
+
+核心知识点这块：搞懂了 @Component、@Service、@RestController 这些注解到底是啥、有啥区别 —— 本质都是把类交给 Spring 容器管理成 Bean，只是用来区分不同层级而已；明白了 Spring Bean 默认是单例的，并发的时候要注意什么，还有配合 @RequiredArgsConstructor 用构造器注入的标准写法。
+
+把 Web 项目三层的分工理清楚了：Controller 层收前端请求、返回统一结果；Service 层写业务逻辑；Mapper 层和数据库打交道。也学了 DTO 的用法，知道用 DTO 传数据可以藏住敏感字段、把数据库表和接口解耦，还有用 @Builder 链式组装对象的写法。
+
+对着项目把登录接口的完整流程顺了一遍：前端发请求→Controller 收参数→Service 处理业务→Mapper 查数据库→生成 Token→转换器组装返回的 DTO→返回给前端。过程中还发现自己代码里一个逻辑错误：登录查询条件里错把邮箱和密码匹配了，正确的应该是按用户名或者邮箱查账号，密码单独用 BCrypt 去校验。
