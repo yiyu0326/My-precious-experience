@@ -76,3 +76,6 @@ HashMap 是看得最细的。JDK 8 里是数组 + 链表 + 红黑树。容量永
 项目分层里，Filter 属于 web 接入层，Controller 是控制层，Service 是业务层，Mapper 是数据访问层；Entity、DTO、VO 属于数据模型载体，并不是逻辑层级，Entity 对应数据库表，DTO 用于层与层之间传输数据；Util 工具类属于基础设施，存放 JwtTokenUtil、ResponseUtil 这类通用工具，分层遵循上层调用下层，下层不能反向依赖上层的原则。同时区分 Filter 和 Interceptor，Filter 属于 Servlet 容器，Interceptor 属于 SpringMVC 内部组件。
 
 本次遇到的报错问题里，com 和 org 只是包命名约定，com 多用于业务项目，org 多用于开源框架，语法上没有区别；两个不同包下类名同为 HttpStatus，不能同时单类型导入，会出现 IDE 报红，只保留需要的那一条导入即可；switch 表达式语法需要用变量接收返回结果，同时必须写 default 分支穷尽枚举所有情况，否则编译报错；Mapper 接口需要添加 @Mapper 注解或者启动类配置 @MapperScan，否则 Spring 无法生成代理对象。Filter 手动输出响应的常规写法为先设置状态码，再设置 contentType 和字符编码，最后写入 json 字符串。开发中需要注意几个坑，Filter 直接写响应之后必须 return，不能继续执行放行方法；token 无效时一定要清理 SecurityContext 防止身份串号；getWriter 调用要放在设置状态码、响应头之后。
+
+2026.12.16
+今天学习了 Java 基础和 JWT 校验相关内容：区分了基本类型与包装类，int、long 这类基本类型不能为 null，无法和 null 比较，而 Integer、Long 包装类可以为 null，泛型和集合只能使用包装类，包装类存在自动装箱拆箱机制，null 拆箱会抛出空指针异常，数值比较包装类应当使用 equals，避免 == 受缓存池影响出现意外结果；boolean 基本类型的 getter 方法遵循 JavaBean 规范命名为 isXxx，Boolean 包装类一般生成 getXxx。在 JWT 取值时，asLong () 返回的是 Long 包装类，如果用 long 基本类型接收会存在语法报错和空指针风险，拿到 claim 的值后需要判空校验。我们自定义了 TokenVerifyResult 作为校验返回对象，增加 boolean 类型的 valid 字段标识 token 是否有效，统一返回对象、不再返回 null，简化上层判断；手写的 isValid () 方法符合规范，IDEA 提示只是推荐使用 Lombok 的 @Getter 自动生成 getter，属于优化建议，不是代码错误，同时注意 Java 构造方法不能像 JS 一样写键值对形式传参，需要按顺序传入参数。
